@@ -20,7 +20,7 @@ let win = [
     [2, 4, 6]
 ];
 
-// Click on boxes
+
 for (let i = 0; i < boxes.length; i++) {
 
     boxes[i].addEventListener("click", function() {
@@ -46,7 +46,7 @@ for (let i = 0; i < boxes.length; i++) {
     });
 }
 
-// Check winner
+
 function checkWinner() {
 
     for (let i = 0; i < win.length; i++) {
@@ -86,7 +86,7 @@ function checkWinner() {
     }
 }
 
-// Restart game
+
 restart.addEventListener("click", function() {
 
     for (let i = 0; i < boxes.length; i++) {
